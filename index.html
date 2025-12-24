@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Link Live</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000;
+        }
+        /* আপনার কোম্পানির নাম সম্বলিত হেডার */
+        .company-header {
+            height: 60px;
+            background: linear-gradient(90deg, #ff0000, #b30000);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 26px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+            position: relative;
+            z-index: 10;
+        }
+        /* আইপি কন্টেন্ট দেখানোর ফ্রেম */
+        .content-frame {
+            width: 100%;
+            height: calc(100% - 60px);
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="company-header">
+        Future Link Live
+    </div>
+
+    <iframe class="content-frame" src="http://10.20.30.40/" title="Future Link Streaming"></iframe>
+
+</body>
+</html>
